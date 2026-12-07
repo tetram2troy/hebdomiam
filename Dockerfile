@@ -13,7 +13,7 @@ COPY . .
 RUN npm run generate
 
 # ── API : binaire Rust en release ───────────────────────────────────────────
-FROM rust:1.100-slim-bookworm@sha256:bb875b0f8ce726053e259034848c471840e96bfe591fd52556178ae9a05e6126 AS api-build
+FROM rust:1.100-slim-bookworm@sha256:e7e97f5b70b6b2ddad4aa07a235d2cf56863618ea254483aebf9e93fbac6f3bc AS api-build
 WORKDIR /app
 COPY api/Cargo.toml api/Cargo.lock ./
 COPY api/src ./src
